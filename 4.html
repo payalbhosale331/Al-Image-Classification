@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Image Classification - Applications</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* Navigation Bar */
+
+nav{
+    background:#0d47a1;
+    padding:15px 0;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav ul li{
+    margin:8px 18px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(to right,#1565c0,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+header h1{
+    font-size:38px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* Content */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.container h2{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h3{
+    color:#1565c0;
+    margin-bottom:12px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin:8px 0;
+}
+
+/* Footer */
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+footer p{
+    margin:6px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+
+<div class="logo">
+AI Image Classification
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">About</a></li>
+<li><a href="3.html">Features</a></li>
+<li><a href="4.html">Technology</a></li>
+<li><a href="5.html">Benefits</a></li>
+
+</ul>
+
+</nav>
+ 
+<!-- Header -->
+
+<header>
+<h1>Applications of AI Image Classification</h1>
+<p>Real-World Uses of Artificial Intelligence</p>
+</header>
+
+<!-- Main Content -->
+
+<div class="container">
+
+<h2>Applications</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🏥 Healthcare</h3>
+<ul>
+<li>Disease detection</li>
+<li>Cancer diagnosis</li>
+<li>Medical image analysis</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🌾 Agriculture</h3>
+<ul>
+<li>Crop disease detection</li>
+<li>Plant identification</li>
+<li>Pest recognition</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🔒 Security</h3>
+<ul>
+<li>Face recognition</li>
+<li>Object detection</li>
+<li>CCTV surveillance</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🛒 Retail</h3>
+<ul>
+<li>Product recognition</li>
+<li>Inventory management</li>
+<li>Smart shopping systems</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🚗 Transportation</h3>
+<ul>
+<li>Traffic sign recognition</li>
+<li>Autonomous vehicles</li>
+<li>Vehicle detection</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🎓 Education</h3>
+<ul>
+<li>AI learning applications</li>
+<li>Smart attendance systems</li>
+<li>Educational image recognition</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🦁 Wildlife</h3>
+<ul>
+<li>Animal species identification</li>
+<li>Forest monitoring</li>
+<li>Biodiversity research</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+<p><strong>Developed By:</strong> Ms. Payal Bhosale</p>
+
+<p><strong>College:</strong> AGCE Polytechnic, Satara</p>
+
+<p><strong>Course:</strong> AI for Software Development</p>
+
+<p><strong>Date:</strong> 20/07/2026</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script>
+const links = document.querySelectorAll("nav a");
+
+links.forEach(link=>{
+    if(link.href===window.location.href){
+        link.style.color="yellow";
+    }
+});
+</script>
+
+</body>
+</html>

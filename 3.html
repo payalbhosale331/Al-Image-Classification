@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Image Classification - How It Works</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* Navigation */
+
+nav{
+    background:#0d47a1;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:0 18px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(to right,#1565c0,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+header h1{
+    font-size:38px;
+}
+
+/* Container */
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:30px;
+}
+
+.container h2{
+    color:#0d47a1;
+    margin-bottom:20px;
+}
+
+.step{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-left:6px solid #1565c0;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.step h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+
+.workflow{
+    background:#ffffff;
+    text-align:center;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+    font-size:22px;
+    line-height:60px;
+    color:#0d47a1;
+    font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+footer p{
+    margin:6px;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">
+AI Image Classification
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">About</a></li>
+<li><a href="3.html">Features</a></li>
+<li><a href="4.html">Technology</a></li>
+<li><a href="5.html">Benefits</a></li>
+
+</ul>
+
+</nav>
+<header>
+<h1>AI Image Classification</h1>
+<p>Working Process</p>
+</header>
+
+<div class="container">
+
+<h2>How AI Image Classification Works</h2>
+
+<div class="step">
+<h3>Step 1 – Image Upload</h3>
+<p>
+The user uploads an image from a computer or mobile device.
+The uploaded image is sent to the AI system for processing.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 2 – Image Preprocessing</h3>
+<p>
+The system resizes the image, removes noise, normalizes pixel values,
+and prepares the image for the AI model.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 3 – Feature Extraction</h3>
+<p>
+The AI model extracts important features such as edges, colors,
+textures, shapes, and patterns that help identify the object.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 4 – Image Classification</h3>
+<p>
+A trained Convolutional Neural Network (CNN) compares the extracted
+features with its learned knowledge and predicts the most suitable
+category.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 5 – Result Display</h3>
+<p>
+The predicted class name and confidence score are displayed to the
+user. The result may also include additional information about the
+identified object.
+</p>
+</div>
+
+<h2>Workflow</h2>
+
+<div class="workflow">
+
+Upload Image
+
+⬇
+
+Preprocessing
+
+⬇
+
+Feature Extraction
+
+⬇
+
+CNN Model Prediction
+
+⬇
+
+Display Result
+
+</div>
+
+</div>
+
+<footer>
+
+<p><b>Developed By:</b> Ms. Payal Bhosale</p>
+
+<p><b>College:</b> AGCE Polytechnic, Satara</p>
+
+<p><b>Course:</b> AI for Software Development</p>
+
+<p><b>Date:</b> 20/07/2026</p>
+
+</footer>
+
+<script>
+const menu=document.querySelectorAll("nav a");
+
+menu.forEach(link=>{
+    if(link.href===window.location.href){
+        link.style.color="yellow";
+    }
+});
+</script>
+
+</body>
+</html>

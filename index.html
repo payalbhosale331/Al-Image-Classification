@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Image Classification - Home</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f5f9ff;
+color:#333;
+}
+
+/* Navigation */
+
+nav{
+background:#0d6efd;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+position:sticky;
+top:0;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:yellow;
+}
+
+/* Hero */
+
+.hero{
+padding:80px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.hero-text{
+width:55%;
+}
+
+.hero-text h1{
+font-size:48px;
+color:#0d6efd;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:20px;
+line-height:1.8;
+margin-bottom:25px;
+}
+
+.hero img{
+width:420px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+/* Button */
+
+.btn{
+display:inline-block;
+background:#0d6efd;
+color:white;
+padding:15px 30px;
+text-decoration:none;
+border-radius:8px;
+font-size:18px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#084298;
+}
+
+/* Features */
+
+.section{
+padding:60px 10%;
+text-align:center;
+}
+
+.section h2{
+font-size:38px;
+margin-bottom:40px;
+color:#0d6efd;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0d6efd;
+}
+
+/* Footer */
+
+footer{
+background:#0d6efd;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+line-height:1.8;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+}
+
+.hero-text{
+width:100%;
+text-align:center;
+margin-bottom:30px;
+}
+
+.hero img{
+width:90%;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:10px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+AI Image Classification
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">About</a></li>
+<li><a href="3.html">Features</a></li>
+<li><a href="4.html">Technology</a></li>
+<li><a href="5.html">Benefits</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Welcome to AI Image Classification</h1>
+
+<p>
+
+Artificial Intelligence (AI) Image Classification is a technology that enables computers to identify and categorize images automatically. By using Machine Learning and Deep Learning algorithms, AI can recognize objects, people, animals, plants, vehicles, and many other visual elements with remarkable accuracy.
+
+</p>
+
+<p>
+
+AI image classification has become an essential part of modern technology, helping industries automate image analysis, improve decision-making, and reduce manual effort. From healthcare to agriculture and smart cities, this technology is transforming the way organizations process visual information.
+
+</p>
+
+<a href="about.html" class="btn">
+Explore AI Image Classification →
+</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700" alt="AI">
+
+</section>
+
+<section class="section">
+
+<h2>Why AI Image Classification?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>⚡ Fast Recognition</h3>
+<p>Classifies images quickly with high accuracy.</p>
+</div>
+
+<div class="card">
+<h3>🤖 Automation</h3>
+<p>Reduces human effort and speeds up repetitive tasks.</p>
+</div>
+
+<div class="card">
+<h3>📊 Smart Decisions</h3>
+<p>Supports real-time decision making using AI.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Productivity</h3>
+<p>Improves efficiency across different industries.</p>
+</div>
+
+<div class="card">
+<h3>🌍 Wide Applications</h3>
+<p>Used in healthcare, agriculture, security, retail and more.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>AI Image Classification Website</h3>
+
+<p><b>Guide:</b> Ms. Payal Bhosale</p>
+
+<p><b>College:</b> AGCE Polytechnic, Satara</p>
+
+<p><b>Course:</b> AI for Software Development</p>
+
+<p><b>Date:</b> 29/06/2026</p>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+const cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+card.addEventListener("click",()=>{
+
+card.style.background="#dbe9ff";
+
+setTimeout(()=>{
+
+card.style.background="white";
+
+},500);
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
